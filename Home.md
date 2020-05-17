@@ -4,8 +4,8 @@ This small project was build in a couple of days and allows you to just download
 
 Game is not finished... I'm on my way of developing and make changes to port to mobile platforms.
 
-![1](https://optiklab.github.io/blog/img/Asteroids.jpg)
+![1](https://optiklab.github.io/img/Asteroids.jpg)
 
-![2](https://optiklab.github.io/blog/img/Asteroids1.jpg)
+![2](https://optiklab.github.io/img/Asteroids1.jpg)
 
-![3](https://optiklab.github.io/blog/img/Asteroids2.jpg)
+![3](https://optiklab.github.io/img/Asteroids2.jpg)
